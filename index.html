@@ -3,41 +3,81 @@
 <head>
     <meta charset="UTF-8">
     <title>Verificar Senha</title>
+    <style>
+
+      /* cor de fundo do projeto */
+      body{
+           background-color: rgb(98, 178, 198);
+
+           /* centralizar conteúdo */
+           display: flex;
+           flex-direction: column;
+           justify-content: center;
+           align-items: center;
+
+           height:100vh;
+           margin: 0;
+      }
+
+      /* estilo do botão */
+      button{
+        background-color: burlywood;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 10px;
+      }
+
+      /* campo de senha */
+      input{
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid gray;
+      }
+
+      </style>
 </head>
 <body>
 
     <h2>Digite a senha</h2>
 
-    <input type="password" id="senha" placeholder="Digite a senha">
+     <!-- Mensagem dentro da caixa -->
+     <input 
+     type="password" 
+     id="senha" 
+     placeholder="Senha do usuário"
+ >
 
-    <button id="botao">Verificar</button>
+ <button id="botao">Verificar</button>
 
-    <p id="resultado"></p>
+ <p id="resultado"></p>
 
-    <script>
+ <script>
 
-        // Senha correta
-        const senhaCorreta = "1234";
+     // Senha correta
+     const senhaCorreta = "1234";
 
-        // Seleciona o botão
-        const botao = document.getElementById("botao");
+     // Seleciona o botão
+     const botao = document.getElementById("botao");
 
-        // Quando clicar no botão
-        botao.addEventListener("click", function() {
+     // Quando clicar no botão
+     botao.addEventListener("click", function() {
 
-            // Pega a senha digitada
-            const senhaDigitada = document.getElementById("senha").value;
+         // Pega a senha digitada
+         const senhaDigitada = document.getElementById("senha").value;
 
-            // Verifica se está correta
-            if (senhaDigitada === senhaCorreta) {
-                document.getElementById("resultado").innerText = "Senha correta!";
-            } else {
-                document.getElementById("resultado").innerText = "Senha incorreta!";
-            }
+         // Verifica se está correta
+         if (senhaDigitada === senhaCorreta) {
+             document.getElementById("resultado").innerText = "Senha correta!";
+         } else {
+             document.getElementById("resultado").innerText = "Senha incorreta!";
+         }
 
-        });
+     });
 
-    </script>
+ </script>
 
 </body>
 </html>
